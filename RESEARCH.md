@@ -12,7 +12,7 @@ Some plants release volatile compounds after damage. Other plants can absorb or 
 
   Real-time mass spectrometry resolved rapid volatile changes after wounding. Sampling delay and the handling control belong in every chamber record. [Source](https://doi.org/10.1371/journal.pone.0020419)
 
-- **Bosch Sensortec, BME688.** 
+- **Bosch Sensortec, BME688.**
 
   The sensor provides gas resistance and environmental channels. Its broad response makes humidity control and an independent chemistry reference important. [Source](https://www.bosch-sensortec.com/en/products/environmental-sensors/gas-sensors/bme688)
 
@@ -20,7 +20,7 @@ Some plants release volatile compounds after damage. Other plants can absorb or 
 
   A receiver experiment in maize distinguishes prior exposure from the subsequent challenge. Use that distinction in any follow-up receiver study. [Source](https://doi.org/10.1111/j.1365-313X.2006.02935.x)
 
-- **Short signalling distances make plant communication a soliloquy.** 
+- **Short signalling distances make plant communication a soliloquy.**
 
   Transport distance constrains what a receiver experiences. Measure flow and sample geometry before extrapolating to open rows. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC3001381/)
 
@@ -32,15 +32,15 @@ Some plants release volatile compounds after damage. Other plants can absorb or 
 
   Ecological review of plant communication. A chemical cue observed by an instrument does not establish an adaptive signal. [Source](https://doi.org/10.1146/annurev-ecolsys-010421-020045)
 
-- **How and why plants came to smell green.** 
+- **How and why plants came to smell green: the origins, biosynthesis, and roles of green leaf volatiles.** Matsui · Journal of Experimental Botany · 2025
 
-  Review of green leaf volatile origins and functions. A mixture can change in composition as well as overall intensity. [Source](https://academic.oup.com/jxb/article/77/11/3267/8245089)
+  Review of green leaf volatile origins and functions. A mixture can change in composition as well as overall intensity. [Source](https://doi.org/10.1093/jxb/eraf385)
 
 - **Practical approaches to plant volatile analysis.** Tholl, Boland, Hansel, Loreto, Röse, Schnitzler · The Plant Journal · 2006
 
   Method selection, collection materials and chemical analysis determine which volatiles a chamber study can recover. [Source](https://doi.org/10.1111/j.1365-313X.2005.02612.x)
 
-- **Electronic nose and gas chromatography in tomato maturity studies, USDA ARS.** 
+- **Electronic nose and gas chromatography in tomato maturity studies, USDA ARS.**
 
   An independent postharvest application pairing sensors and analytical chemistry. Fruit maturity and handling are competing sources of signal near a greenhouse sampling bench. [Source](https://www.ars.usda.gov/research/publications/publication/?seqNo115=91938)
 
