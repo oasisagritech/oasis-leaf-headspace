@@ -1,0 +1,24 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content=width=device-width><title>Leaf Headspace calculator</title><main><h1>Leaf Headspace</h1><section><h2>Try a measurement</h2><p>Resistance in ohms from the same heater step and time window. Relative humidity in percent. Record air temperature and collection times in the field log. The starting values are synthetic. Calculations run on this device.</p><form id="measurement-form"><label>Blank resistance (Ω)<input type="number" step="any" required value="100000"></label><label>Sample resistance (Ω)<input type="number" step="any" required value="80000"></label><label>Blank relative humidity (%)<input type="number" step="any" required value="56"></label><label>Sample relative humidity (%)<input type="number" step="any" required value="57"></label><button type="submit">Calculate</button><output aria-live="polite"></output></form></section><script>function requireValue(valid) {
+  if (!valid) throw new Error("Check input ranges, counts and units.");
+}
+function calculate(values) {
+    requireValue(values.every(Number.isFinite));
+    const [blank, sample, r0, r1] = values;
+    requireValue(blank > 0 && sample > 0 && [r0, r1].every(x => x >= 0 && x <= 100));
+    return [Math.log(blank) - Math.log(sample), r1 - r0];
+}
+const form = document.querySelector("#measurement-form");
+const output = form.querySelector("output");
+function update() {
+  try {
+    const values = Array.from(form.querySelectorAll("input"), input => input.valueAsNumber);
+    const result = calculate(values);
+    requireValue(result.every(Number.isFinite));
+    output.textContent = result.map((n, i) => ["Log blank/sample ratio", "Humidity change (percentage points)"][i] + " = " + Number(n.toPrecision(6))).join("\n");
+  } catch (error) {
+    output.textContent = error.message;
+  }
+}
+form.addEventListener("submit", event => { event.preventDefault(); update(); });
+form.addEventListener("input", () => { output.textContent = "Calculate to update the result."; });
+update();</script></main></html>

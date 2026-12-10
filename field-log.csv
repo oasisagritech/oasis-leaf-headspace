@@ -1,0 +1,1 @@
+timestamp_utc,record_id,block,unit_id,arm,cultivar,batch,operator,raw_file,heater_step,flow_ml_min,chamber_ml,cut_time_utc,window_start_utc,air_temp_c,rh_pct,resistance_ohm,gc_sample_id,deviation

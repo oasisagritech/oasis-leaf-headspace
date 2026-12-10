@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+title: "Leaf Headspace — Oasis Agritech plant research kit"
+type: software
+authors:
+  - name: "Oasis Agritech"
+repository-code: "https://github.com/oasisagritech/oasis-leaf-headspace"
+url: "https://oasisagritech.org/products/leaf-headspace/"
+license: MIT
