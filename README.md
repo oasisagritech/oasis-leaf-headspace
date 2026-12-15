@@ -1,6 +1,6 @@
 # Leaf Headspace
 
-**Software prototype (TRL 3)** · Chamber comparison. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Chamber comparison: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
 A reusable chamber draws air past a gas sensor. The grower or research partner records a blank, a leaf measurement and a recovery check in the same session. The first use is a controlled greenhouse sampling study.
 
@@ -8,7 +8,7 @@ A reusable chamber draws air past a gas sensor. The grower or research partner r
 
 ## Current evidence
 
-Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 

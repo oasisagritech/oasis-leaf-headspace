@@ -3,10 +3,13 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'Leaf Headspace: chamber gas-sensor test for wounded tomato leaves'
-abstract: Leaf Headspace software prototype for chamber comparison. The example gave a log ratio of 0.22314
-  with a one-point humidity difference. The browser calculation and Python agreed on 300 generated inputs.
-  Allocation and the separate blocked trial summary ran from the command line. Physical calibration and
-  field validation are pending.
+abstract: 'A reusable headspace chamber draws air past a metal-oxide gas sensor to test whether a freshly
+  clipped tomato leaflet can be distinguished from a handled, intact one, using blank-sample-blank cycles
+  and a laboratory GC-MS reference. The kit holds offline analysis and trial-allocation software, a study
+  protocol, an annotated bibliography and a parts list. It is a research concept: the software has passed
+  automated tests on synthetic data only, and hardware calibration, plant trials and field performance
+  have not been verified.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
