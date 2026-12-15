@@ -1,12 +1,14 @@
 # Leaf Headspace
 
+**Software prototype (TRL 3)** · Chamber comparison. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+
 A reusable chamber draws air past a gas sensor. The grower or research partner records a blank, a leaf measurement and a recovery check in the same session. The first use is a controlled greenhouse sampling study.
 
 **Can a chamber sensor distinguish a freshly clipped tomato leaflet from a handled, intact one?** [Product page](https://oasisagritech.org/products/leaf-headspace/) · [Study page](https://oasisagritech.org/studies/plant-senses/leaf-headspace/) · [Research programme](https://oasisagritech.org/studies/plant-senses/)
 
 ## Current evidence
 
-Research instrument concept with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
+Research instrument with an offline analysis tool tested on synthetic records. Hardware calibration, plant observations and independent field trials are pending. The fixture values demonstrate the calculations.
 
 ## Assemble the first bench
 
@@ -43,7 +45,7 @@ A resistance change does not identify a compound, insect or disease. Detection l
 
 ## Cite
 
-Haddad H. (2026). Leaf Headspace v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072108
+Haddad H. (2026). Leaf Headspace v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072108
 
 This DOI always resolves to the latest archived version.
 
