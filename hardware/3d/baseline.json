@@ -1,0 +1,22 @@
+{
+  "chamber-lid": {
+    "volume": 61206.2,
+    "bed_area": 87.7,
+    "overhang": 7507.1,
+    "size": [
+      96.0,
+      96.0,
+      26.9
+    ]
+  },
+  "leaf-stand": {
+    "volume": 7035.4,
+    "bed_area": 1556.9,
+    "overhang": 0.0,
+    "size": [
+      50.0,
+      50.0,
+      23.9
+    ]
+  }
+}
