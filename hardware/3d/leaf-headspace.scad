@@ -39,9 +39,9 @@ module leaf_stand() {
   }
 }
 
-if (part == "chamber-lid") chamber_lid();
-if (part == "leaf-stand") leaf_stand();
-if (part == "all") {
+mat_scale() if (part == "chamber-lid") chamber_lid();
+mat_scale() if (part == "leaf-stand") leaf_stand();
+mat_scale() if (part == "all") {
   translate([50, 50, 12]) chamber_lid();
   translate([150, 50, 0]) leaf_stand();
 }
