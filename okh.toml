@@ -1,0 +1,53 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "Leaf Headspace"
+repo = "https://github.com/oasisagritech/oasis-leaf-headspace"
+version = "0.2.0"
+release = "https://doi.org/10.5281/zenodo.25072108"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A reusable chamber draws air past a gas sensor to test whether it can tell a freshly clipped tomato leaflet from a handled, intact one, with a blank and a recovery check in every session. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.25072108"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "parts.csv"
+manufacturing-instructions = "hardware/3d/README.md"
+user-manual = "STUDY.md"
+source = ["hardware/3d/leaf-headspace.scad", "hardware/3d/oasis_lib.scad"]
+
+[[image]]
+location = "hardware/3d/preview.png"
+depicts = "Preview of the Leaf Headspace design"
+
+[[part]]
+name = "chamber lid"
+tsdc = "3DP"
+export = ["hardware/3d/stl/chamber-lid.stl"]
+[part.outer-dimensions]
+width = 96.0
+depth = 96.0
+height = 26.9
+
+[[part]]
+name = "leaf stand"
+tsdc = "3DP"
+export = ["hardware/3d/stl/leaf-stand.stl"]
+[part.outer-dimensions]
+width = 50.0
+depth = 50.0
+height = 23.9
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.25072108"
+installation-guide = "README.md"
