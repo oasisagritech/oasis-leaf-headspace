@@ -45,7 +45,7 @@ A resistance change does not identify a compound, insect or disease. Detection l
 
 ## Cite
 
-Haddad H. (2026). Leaf Headspace v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072108
+Haddad H. (2026). Leaf Headspace v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25072108
 
 This DOI always resolves to the latest archived version.
 

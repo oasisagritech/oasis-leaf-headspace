@@ -8,14 +8,14 @@ abstract: 'A reusable headspace chamber draws air past a metal-oxide gas sensor 
   and a laboratory GC-MS reference. The kit holds offline analysis and trial-allocation software, a study
   protocol, an annotated bibliography and a parts list. It is a research concept: the software has passed
   automated tests on synthetic data only, and hardware calibration, plant trials and field performance
-  have not been verified.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
+  have not been verified. Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md);
+  the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-leaf-headspace
 url: https://oasisagritech.org/products/leaf-headspace/
